@@ -1,0 +1,87 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #ff0000;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container {
+    padding: 20px;
+    text-align: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+    margin: auto;
+}
+
+input {
+    padding: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #ff0000;
+    color: rgb(255, 255, 255);
+    border: none;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    background: #863636;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: rgb(255, 255, 255);
+    padding: 15px;
+    width: 200px;
+    box-shadow: 0 0 5px #ffffff;
+}
+
+.card img {
+    width: 100%;
+}
+
+.produto {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.produto img {
+    width: 250px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .produto {
+        flex-direction: column;
+    }
+}
